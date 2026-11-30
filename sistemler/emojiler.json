@@ -1,0 +1,142 @@
+{
+  "ym_equalizer": {
+    "id": "1568962465054851215",
+    "name": "ym_equalizer",
+    "tag": "<:ym_equalizer:1568962465054851215>"
+  },
+  "ym_error": {
+    "id": "1568962883314778260",
+    "name": "ym_error",
+    "tag": "<:ym_error:1568962883314778260>"
+  },
+  "ym_info": {
+    "id": "1568962887991427132",
+    "name": "ym_info",
+    "tag": "<:ym_info:1568962887991427132>"
+  },
+  "ym_live": {
+    "id": "1568962469924315316",
+    "name": "ym_live",
+    "tag": "<:ym_live:1568962469924315316>"
+  },
+  "ym_loop_queue": {
+    "id": "1568962474403962910",
+    "name": "ym_loop_queue",
+    "tag": "<:ym_loop_queue:1568962474403962910>"
+  },
+  "ym_loop_track": {
+    "id": "1568962478874824864",
+    "name": "ym_loop_track",
+    "tag": "<:ym_loop_track:1568962478874824864>"
+  },
+  "ym_music": {
+    "id": "1568962483409002568",
+    "name": "ym_music",
+    "tag": "<:ym_music:1568962483409002568>"
+  },
+  "ym_pause": {
+    "id": "1568962487775273113",
+    "name": "ym_pause",
+    "tag": "<:ym_pause:1568962487775273113>"
+  },
+  "ym_ping": {
+    "id": "1568962892471083038",
+    "name": "ym_ping",
+    "tag": "<:ym_ping:1568962892471083038>"
+  },
+  "ym_play": {
+    "id": "1568962492443402381",
+    "name": "ym_play",
+    "tag": "<:ym_play:1568962492443402381>"
+  },
+  "ym_previous": {
+    "id": "1568962496839164047",
+    "name": "ym_previous",
+    "tag": "<:ym_previous:1568962496839164047>"
+  },
+  "ym_queue": {
+    "id": "1568962501549363400",
+    "name": "ym_queue",
+    "tag": "<:ym_queue:1568962501549363400>"
+  },
+  "ym_radio": {
+    "id": "1568962506054176898",
+    "name": "ym_radio",
+    "tag": "<:ym_radio:1568962506054176898>"
+  },
+  "ym_rad_chill": {
+    "id": "1568965589777776730",
+    "name": "ym_rad_chill",
+    "tag": "<:ym_rad_chill:1568965589777776730>"
+  },
+  "ym_rad_dance": {
+    "id": "1568965594366091334",
+    "name": "ym_rad_dance",
+    "tag": "<:ym_rad_dance:1568965594366091334>"
+  },
+  "ym_rad_hit": {
+    "id": "1568965598728159282",
+    "name": "ym_rad_hit",
+    "tag": "<:ym_rad_hit:1568965598728159282>"
+  },
+  "ym_rad_pop": {
+    "id": "1568965603161673748",
+    "name": "ym_rad_pop",
+    "tag": "<:ym_rad_pop:1568965603161673748>"
+  },
+  "ym_rad_slow": {
+    "id": "1568965607666229279",
+    "name": "ym_rad_slow",
+    "tag": "<:ym_rad_slow:1568965607666229279>"
+  },
+  "ym_search": {
+    "id": "1568962897114173540",
+    "name": "ym_search",
+    "tag": "<:ym_search:1568962897114173540>"
+  },
+  "ym_shuffle": {
+    "id": "1568962510424645765",
+    "name": "ym_shuffle",
+    "tag": "<:ym_shuffle:1568962510424645765>"
+  },
+  "ym_skip": {
+    "id": "1568962515700949052",
+    "name": "ym_skip",
+    "tag": "<:ym_skip:1568962515700949052>"
+  },
+  "ym_sparkles": {
+    "id": "1568962520176402513",
+    "name": "ym_sparkles",
+    "tag": "<:ym_sparkles:1568962520176402513>"
+  },
+  "ym_stop": {
+    "id": "1568962524685279285",
+    "name": "ym_stop",
+    "tag": "<:ym_stop:1568962524685279285>"
+  },
+  "ym_success": {
+    "id": "1568962901778239528",
+    "name": "ym_success",
+    "tag": "<:ym_success:1568962901778239528>"
+  },
+  "ym_vinyl": {
+    "id": "1568962529453940798",
+    "name": "ym_vinyl",
+    "tag": "<:ym_vinyl:1568962529453940798>"
+  },
+  "ym_vol_high": {
+    "id": "1568962534365732884",
+    "name": "ym_vol_high",
+    "tag": "<:ym_vol_high:1568962534365732884>"
+  },
+  "ym_vol_low": {
+    "id": "1568962545778163742",
+    "name": "ym_vol_low",
+    "tag": "<:ym_vol_low:1568962545778163742>"
+  },
+  "ym_warning": {
+    "id": "1568962906278858932",
+    "name": "ym_warning",
+    "tag": "<:ym_warning:1568962906278858932>"
+  }
+}

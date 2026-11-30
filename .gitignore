@@ -1,0 +1,29 @@
+# Ortam Değişkenleri ve Gizli Anahtarlar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.pfx
+
+# Bağımlılıklar ve Node
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+
+# Veritabanı, Cache ve Loglar
+*.db
+*.db-*
+*.sqlite
+*.sql
+logs/
+*.log
+backups/
+.DS_Store
+Thumbs.db
+
+# Public Repo Hardening — keep only core music systems, commands & events
+*.bat
+scripts/
